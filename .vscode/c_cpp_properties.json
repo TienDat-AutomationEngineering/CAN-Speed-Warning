@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "STM32",
+            "compileCommands": "${workspaceFolder}/build/Debug/compile_commands.json",
+            "includePath": [
+                "C:/Users/Admin/Claude/Projects/AUTOMOTIVE TRAINING/CAN_STM/SpeedSender_autosar_rtw",
+                "C:/Users/Admin/Claude/Projects/AUTOMOTIVE TRAINING/CAN_STM/SpeedSender_autosar_rtw/stub",
+                "C:/Users/Admin/Claude/Projects/AUTOMOTIVE TRAINING/CAN_STM/WarningLogic_autosar_rtw",
+                "C:/Users/Admin/Claude/Projects/AUTOMOTIVE TRAINING/CAN_STM/WarningLogic_autosar_rtw/stub",
+                "C:/Users/Admin/Claude/Projects/AUTOMOTIVE TRAINING/CAN_STM/AUTOSAR_Include"
+            ],
+            "intelliSenseMode": "windows-msvc-x64",
+            "cStandard": "c17",
+            "cppStandard": "gnu++14"
+        }
+    ],
+    "version": 4
+}

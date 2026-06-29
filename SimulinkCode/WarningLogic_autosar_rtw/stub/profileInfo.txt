@@ -1,0 +1,5 @@
+#C:\Users\Admin\OneDrive - ut.edu.vn\Documents\MATLAB\WarningLogic_autosar_rtw\stub\Rte_WarningLogic.h
+#this file contains the list of RTE methods that the profiling must filter out
+-Rte_IRead_WarningLogic_Step_VehSpdLgt_VehSpdLgt
+-Rte_IWrite_WarningLogic_Step_DrvrWarnReq_DrvrWarnReq
+-Rte_IWriteRef_WarningLogic_Step_DrvrWarnReq_DrvrWarnReq

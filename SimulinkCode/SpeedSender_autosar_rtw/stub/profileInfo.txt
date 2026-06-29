@@ -1,0 +1,5 @@
+#C:\Users\Admin\OneDrive - ut.edu.vn\Documents\MATLAB\SpeedSender_autosar_rtw\stub\Rte_SpeedSender.h
+#this file contains the list of RTE methods that the profiling must filter out
+-Rte_IRead_SpeedSender_Step_ADC_Raw_ADC_Raw
+-Rte_IWrite_SpeedSender_Step_VehSpdLgt_VehSpdLgt
+-Rte_IWriteRef_SpeedSender_Step_VehSpdLgt_VehSpdLgt
